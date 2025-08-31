@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Matches</h2>
+<table>
+    <tr>
+        <th>Donor Name</th><th>Recipient Name</th><th>Organ</th><th>Blood Type</th>
+    </tr>
+    {% for match in matches %}
+    <tr>
+        <td>{{ match.donor.name }}</td>
+        <td>{{ match.recipient.name }}</td>
+        <td>{{ match.donor.organ }}</td>
+        <td>{{ match.donor.blood_type }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
